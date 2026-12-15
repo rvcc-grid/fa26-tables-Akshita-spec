@@ -1,3 +1,98 @@
+/* BTS Purple & Neon Radio Station Theme */
 body {
-  background-color: aliceblue;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #1a0b2e 0%, #3b185f 50%, #240b36 100%);
+  color: #f8f7ff;
+  margin: 0;
+  padding: 30px 20px;
+  min-height: 100vh;
+}
+
+h1 {
+  text-align: center;
+  color: #e0aaff;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+  text-shadow: 0 0 12px rgba(224, 170, 255, 0.5);
+}
+
+/* Extra Credit: Responsive Introduction */
+.intro {
+  max-width: 850px;
+  margin: 0 auto 25px auto;
+  background-color: rgba(123, 44, 191, 0.25);
+  border-left: 4px solid #c77dff;
+  padding: 15px 20px;
+  border-radius: 6px;
+  line-height: 1.6;
+  color: #e9d8fd;
+  font-size: 1rem;
+}
+
+/* Uses the existing .table-container class from your starter file */
+.table-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  background-color: rgba(22, 11, 40, 0.9);
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.65);
+  border: 1px solid #7b2cbf;
+  overflow-x: auto;
+}
+
+/* 5 Columns x 10 Rows Table with Visible Borders */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #241242;
+}
+
+/* Credit your source in a <caption> */
+caption {
+  caption-side: bottom;
+  margin-top: 14px;
+  font-size: 0.9rem;
+  color: #cbb2fe;
+  font-style: italic;
+}
+
+th, td {
+  border: 1px solid #7b2cbf;
+  padding: 12px 15px;
+  text-align: left;
+}
+
+/* Distinguish the top row (column headings) */
+thead th {
+  background-color: #9d4edd;
+  color: #ffffff;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  border-bottom: 3px solid #e0aaff;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #2d1652;
+}
+
+tbody tr:hover {
+  background-color: #3c1e6e;
+  transition: background-color 0.2s ease;
+}
+
+.sub-info {
+  display: block;
+  font-size: 0.85rem;
+  color: #c77dff;
+  margin-top: 3px;
+}
+
+.rating {
+  font-weight: bold;
+  color: #ffd166;
+  text-align: center;
+  white-space: nowrap;
 }
